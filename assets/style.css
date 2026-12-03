@@ -319,3 +319,8 @@ footer small { font-family: var(--mono); color: var(--muted); letter-spacing: .0
 .release-list.two-col { columns: 2; column-gap: 48px; }
 .release-list.two-col li { break-inside: avoid; }
 @media (max-width: 860px) { .releases.epk-covers { grid-template-columns: repeat(2, 1fr); } .release-list.two-col { columns: 1; } .logo-tiles { grid-template-columns: 1fr 1fr; } }
+
+/* Ruby chat: hide the "Welcome" greeting bubble on phones (launcher button stays) */
+@media (max-width: 760px) {
+  [class*="artibot-launcher-bubble"] { display: none !important; }
+}
