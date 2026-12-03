@@ -322,5 +322,7 @@ footer small { font-family: var(--mono); color: var(--muted); letter-spacing: .0
 
 /* Ruby chat: hide the "Welcome" greeting bubble on phones (launcher button stays) */
 @media (max-width: 760px) {
-  [class*="artibot-launcher-bubble"] { display: none !important; }
+  html body [id^="artibot-wrapper"] [class*="artibot-launcher-bubble"][class*="artibot-launcher-bubble"][class*="artibot-launcher-bubble"][class*="artibot-launcher-bubble"][class*="artibot-launcher-bubble"] {
+    display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important;
+  }
 }
